@@ -2,6 +2,7 @@
   "expo": {
     "name": "lingospin-mobile",
     "slug": "lingospin-mobile",
+    "scheme": "lingospin",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,9 +14,13 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "app.lingospin.mobile",
+      "buildNumber": "1"
     },
     "android": {
+      "package": "app.lingospin.mobile",
+      "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -24,6 +29,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7f7e8bf0-9f1b-4cdc-b1cb-1f4ede095ab5"
+      }
     }
   }
 }

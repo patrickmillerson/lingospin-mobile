@@ -1,0 +1,41 @@
+# Node/Expo
+node_modules/
+.expo/
+.expo-shared/
+dist/
+build/
+web-build/
+*.log
+npm-debug.log*
+yarn-error.log
+
+# Native build outputs
+android/app/build/
+android/.gradle/
+android/.cxx/
+ios/build/
+ios/Pods/
+*.xcworkspace
+DerivedData/
+
+# Secrets / creds
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.cer
+*.pem
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional
+coverage/
+__tests__/
+docs/

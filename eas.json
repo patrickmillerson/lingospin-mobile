@@ -1,13 +1,32 @@
 {
-  "cli": { "version": ">= 11.0.0" },
+  "cli": { "version": ">= 11.0.0", "appVersionSource": "remote" },
   "build": {
     "development": {
       "developmentClient": true,
       "distribution": "internal",
-      "env": { "EXPO_PUBLIC_API_BASE": "http://192.168.0.17:8000" }
+      "env": { "EXPO_PUBLIC_API_BASE": "http://192.168.0.25:8000" },
+      "node": "20.11.1",
+      "yarn": "1.22.22",
+      "android": { "image": "ubuntu-22.04-jdk-17-ndk-r26b" },
+      "installCommand": "yarn install --frozen-lockfile --non-interactive --network-timeout 600000"
     },
     "production": {
-      "env": { "EXPO_PUBLIC_API_BASE": "https://api.yourdomain.com" }
+      "env": { "EXPO_PUBLIC_API_BASE": "https://lingospin.smartenovation.org" },
+      "node": "20.11.1",
+      "yarn": "1.22.22",
+      "android": { "image": "ubuntu-22.04-jdk-17-ndk-r26b" },
+      "installCommand": "yarn install --frozen-lockfile --non-interactive --network-timeout 600000"
+    },
+    "apk": {
+      "distribution": "internal",
+      "env": { "EXPO_PUBLIC_API_BASE": "https://lingospin.smartenovation.org" },
+      "node": "20.11.1",
+      "yarn": "1.22.22",
+      "android": {
+        "image": "ubuntu-22.04-jdk-17-ndk-r26b",
+        "gradleCommand": ":app:assembleRelease"
+      },
+      "installCommand": "yarn install --frozen-lockfile --non-interactive --network-timeout 600000"
     }
   }
 }
