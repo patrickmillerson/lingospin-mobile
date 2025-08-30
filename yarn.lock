@@ -4454,7 +4454,7 @@ react-native-screens@~4.11.1:
 
 react-native-web@^0.20.0:
   version "0.20.0"
-  resolved "https://registry.npmjs.org/react-native-web/-/react-native-web-0.20.0.tgz"
+  resolved "https://registry.yarnpkg.com/react-native-web/-/react-native-web-0.20.0.tgz#3fb0591999ed4b54d7822a2785547415e8a5c031"
   integrity sha512-OOSgrw+aON6R3hRosCau/xVxdLzbjEcsLysYedka0ZON4ZZe6n9xgeN9ZkoejhARM36oTlUgHIQqxGutEJ9Wxg==
   dependencies:
     "@babel/runtime" "^7.18.6"
